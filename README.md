@@ -1,0 +1,2 @@
+# prooffault-block-chain-based-digital-fir-management-system
+Blockchain-Based Digital FIR Management System enables citizens to file complaints digitally and allows authorities to manage FIR records securely. It uses blockchain technology to maintain tamper-proof records, protect digital evidence, and improve transparency, accountability, and accessibility throughout the complaint management process.
